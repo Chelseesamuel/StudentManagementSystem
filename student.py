@@ -43,7 +43,8 @@ def delete_student():
             return
 
     print("Student not found.")
-
+def count_students():
+    print("Total Students:", len(students))
 while True:
     print("\n--- STUDENT MANAGEMENT SYSTEM ---")
     print("1. Add Student")
@@ -51,6 +52,7 @@ while True:
     print("3. Search Student")
     print("4. Delete Student")
     print("5. Exit")
+    print("6. Count Total Students")
 
     choice = input("Enter your choice: ")
 
@@ -62,6 +64,8 @@ while True:
         search_student()
     elif choice == "4":
         delete_student()
+    elif choice == "6":
+        count_students()
     elif choice == "5":
         print("Thank you!")
         break
